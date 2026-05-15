@@ -1,0 +1,29 @@
+"""
+Program Name: Unit_2_Participation
+
+Author: Zachary Ostheimer
+
+Purpose: This program changes the appearance of my name
+
+Starter Code: No starter code was used
+
+Date: 05/12/2026
+
+"""
+ 
+name = "zachary Ostheimer"                         
+ #store  name as variable
+ 
+print(name.lower())                                 
+#print in all lowercase
+print(name.upper())                                 
+#print in all uppercase
+print(name.title())                                 
+#print in title case 
+ 
+print(name.ljust(25, '_'))                          
+#left aligned
+print(name.rjust(25, '_'))                          
+#right aligned
+print(name.center(25, '_'))                         
+#centered
